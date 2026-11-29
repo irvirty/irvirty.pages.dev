@@ -819,10 +819,10 @@ var sitemapJsonVar = [
         "time": "id"
     },
     {
-        "text": "Typing speed with the keyboard\n\nTyping speed with the keyboard. 10-Finger Typing Trainer. WPM. Typing test. | typing speed keyborad: ",
-        "url": "\/games\/typing-speed-keyborad-70\/index.html",
+        "text": "Typing speed with the keyboard\n\nTyping speed with the keyboard. 10-Finger Typing Trainer. WPM. Typing test. | typing speed keyboard: ",
+        "url": "\/games\/typing-speed-keyboard-70\/index.html",
         "tag": " #typing #speed #10 #finger #trainer #WPM #test #tool #tools #CSS #JavaScript #project",
-        "id": "baae59c58aff06893032c75688021435",
+        "id": "f6f7dce9e588a77f404cac1ef142f8f7",
         "time": "id"
     },
     {
