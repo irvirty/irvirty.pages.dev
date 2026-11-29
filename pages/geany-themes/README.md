@@ -4,14 +4,14 @@ README.md
 
 # Light Color
 #### Screenshot Gnome
-![screenshot light theme](abc-light.png)
-### [abc-light.conf](abc-light.conf)
+![screenshot light theme](simple-light.png)
+### [simple-light.conf](simple-light.conf)
 
 
 # Dark Color
 #### Screenshot Gnome
-![screenshot dark theme](abc-dark.png)
-### [abc-dark.conf](abc-dark.conf)
+![screenshot dark theme](simple-dark.png)
+### [simple-dark.conf](simple-dark.conf)
 
 
 ## put theme-name.conf in ~/.config/geany/colorschemes/
