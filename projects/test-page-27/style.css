@@ -1,7 +1,9 @@
 /* v.1.1.5 */
 
 
-
+.testRandom {
+color: random(red, green, blue);
+}
 
 /**/
 .testBoldHover:hover { font-weight: bold; }
