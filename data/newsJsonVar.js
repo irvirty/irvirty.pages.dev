@@ -3,6 +3,16 @@ var newsJsonVar =
 
 [
     {
+        "id": "101",
+        "text": "Social media to be banned for under-16s from May",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/www.bbc.com\/news\/articles\/c6ly59eq830po",
+        "tag": "#SocialNetwrok #UK #age #ban #web",
+        "time": 1796721416,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/news\/?id=101\"  title=\"id=101 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "100",
         "text": "The 2026 FIFA World Cup ended with Spain winning. Spain - Argentina: 1 - 0",
         "text2": "",
