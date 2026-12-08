@@ -3,6 +3,16 @@ var newsJsonVar =
 
 [
     {
+        "id": "103",
+        "text": "Firefox 162.0, See All New Features, Updates and Fixes",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/www.firefox.com\/en-US\/firefox\/162.0\/releasenotes\/",
+        "tag": "#app #software #browser #web",
+        "time": 1796750725,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/news\/?id=103\"  title=\"id=103 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "100",
         "text": "The 2026 FIFA World Cup ended with Spain winning. Spain - Argentina: 1 - 0",
         "text2": "",
