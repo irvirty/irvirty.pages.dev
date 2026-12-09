@@ -6,6 +6,8 @@
 let tagBody = `<aside>
 <div class="wrapper2 tCenter">
 
+<div class="padding medium op tCenter">Tag cloud:</div>
+
 <div id="printTagsHeader"></div>
 
 <div id="printTags" class="balance notUnderline"></div>
@@ -338,7 +340,7 @@ tagListCloud("");
 function modeSwitch(mode, tagList, tagListSortConf){
 
 let tagModePrint = "";
-let tagsModeList = `Search SearchOther News Social Hashtag GooglePS`;
+let tagsModeList = `Search SearchOther News Hashtag GooglePS`;
 
 let arr = fuMSplit(tagsModeList);
 let tagListPrint = `<span class="op">mode:</span>`;
