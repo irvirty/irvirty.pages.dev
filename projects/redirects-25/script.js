@@ -1,4 +1,4 @@
-// Search redirect v.2.15.21
+// Search redirect v.2.15.22
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -653,7 +653,7 @@ q = q3.replace(qCom, '');
 q = q.trim();
 q = encodeURIComponent(q);
 urlList = [
-"https://www.oddsrabbit.com/t/$q/",
+"https://www.oddsrabbit.com/t/" + q + "/",
 ];
 if (q == ""){
 urlList = [
