@@ -1,4 +1,4 @@
-// Search redirect v.2.15.22
+// Search redirect v.2.15.23
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -424,7 +424,7 @@ q = q3.replace(qCom, '');
 q = q.trim();
 q = encodeURIComponent(q);
 urlList = [
-"https://www.threads.net/search/?q=" + q + "&serp_type=default",
+"https://www.threads.net/search/?q=" + q,
 ];
 if (q == ""){
 urlList = [
@@ -678,6 +678,8 @@ urlList = [
 "https://www.reddit.com/search/?q=" + q + "&type=posts&sort=new",
 "https://www.tumblr.com/search/" + q,
 "https://wordpress.com/discover/search?q=" + q,
+"https://www.threads.net/search/?q=" + q,
+"https://x.com/search?q=" + q,
 ];
 if (q == ""){
 urlList = [
@@ -687,6 +689,8 @@ urlList = [
 "https://www.reddit.com/",
 "https://www.tumblr.com/",
 "https://wordpress.com/discover/",
+"https://www.threads.net/",
+"https://x.com/",
 ];
 }
 random = urlList[fuMRandom(0, urlList.length - 1)];
