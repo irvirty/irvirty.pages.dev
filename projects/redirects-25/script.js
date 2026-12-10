@@ -1,4 +1,4 @@
-// Search redirect v.2.15.19
+// Search redirect v.2.15.20
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -810,6 +810,24 @@ urlList = [
 "https://news.google.com/",
 "https://www.bing.com/news",
 "https://www.mojeek.com/news",
+"https://www.techmeme.com/",
+];
+}
+random = urlList[fuMRandom(0, urlList.length - 1)];
+url = random;
+sRedirectUrl = url;
+break;
+
+
+case "mem#":
+q = q3.replace(qCom, '');
+q = q.trim();
+q = encodeURIComponent(q);
+urlList = [
+"https://www.techmeme.com/search/query?q=" + q,
+];
+if (q == ""){
+urlList = [
 "https://www.techmeme.com/",
 ];
 }
