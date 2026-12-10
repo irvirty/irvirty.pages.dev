@@ -1,4 +1,4 @@
-// Search redirect v.2.15.20
+// Search redirect v.2.15.21
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -647,19 +647,46 @@ sRedirectUrl = url;
 break;
 
 
+case "odd#":
+case "rab#":
+q = q3.replace(qCom, '');
+q = q.trim();
+q = encodeURIComponent(q);
+urlList = [
+"https://www.oddsrabbit.com/t/$q/",
+];
+if (q == ""){
+urlList = [
+"https://www.oddsrabbit.com/",
+];
+}
+random = urlList[fuMRandom(0, urlList.length - 1)];
+url = random;
+sRedirectUrl = url;
+break;
+
+
 case "s#":
 case "soc#":
 q = q3.replace(qCom, '');
 q = q.trim();
 q = encodeURIComponent(q);
 urlList = [
-//"https://nostter.app/search?q=" + q + "&proxy=on",
+"https://nostter.app/search?q=" + q + "&proxy=on",
 "https://bsky.app/search?q=" + q,
+"https://www.oddsrabbit.com/t/" + q + "/",
+"https://www.reddit.com/search/?q=" + q + "&type=posts&sort=new",
+"https://www.tumblr.com/search/" + q,
+"https://wordpress.com/discover/search?q=" + q,
 ];
 if (q == ""){
 urlList = [
-//"https://nostter.app/",
+"https://nostter.app/",
 "https://bsky.app/",
+"https://www.oddsrabbit.com/",
+"https://www.reddit.com/",
+"https://www.tumblr.com/",
+"https://wordpress.com/discover/",
 ];
 }
 random = urlList[fuMRandom(0, urlList.length - 1)];
