@@ -1,5 +1,15 @@
 [
     {
+        "id": "128",
+        "text": "Fixed: Middle-Click Paste Not Working in GNOME Terminal on Ubuntu | by gengwg | Medium",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/gengwg.medium.com\/fixed-middle-click-paste-not-working-in-gnome-terminal-on-ubuntu-90ba4ae0150a",
+        "tag": "#fix #Linux #Ubuntu #terminal",
+        "time": 1796919553,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/notes\/?id=128\"  title=\"id=128 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "127",
         "text": "Running Julia .jl files - Stack Overflow",
         "text2": "",

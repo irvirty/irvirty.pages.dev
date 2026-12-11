@@ -2,7 +2,10 @@
 
 <!--https://stackoverflow.com/questions/61071158/add-image-with-link-in-githubs-readme-md#-->
 [![banner](/img/github-banner-settings.png)](/img/screenshot.png)  
+---
   
+ℹ️ The site consists of pure HTML, CSS, and JavaScript, but many elements are pre-generated using PHP and MariaDB (XAMPP). 
+   
 ---
   
 ## ⭐ Features:   
@@ -36,13 +39,3 @@ Others:
 ## 💾 Download:
   
 [Download ZIP](https://github.com/irvirty/irvirty.pages.dev/archive/refs/heads/main.zip)
-
-
-
-
-<!--
-Tags backup:
-javascript, css, html, website, portfolio, web-development, projects, personal-website, homepage, startpage, web-design, webdev, webdesign, cloudflare-page, search-redirect, static-site,
--->
-
-
