@@ -1,4 +1,4 @@
-// Search redirect v.2.15.23
+// Search redirect v.2.15.24
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -280,6 +280,44 @@ sRedirectUrl = url;
 break;
 
 
+case "substack#":
+case "sub#":
+q = q3.replace(qCom, '');
+q = q.trim();
+q = encodeURIComponent(q);
+urlList = [
+"https://substack.com/search/"+ q +"?searching=note",
+];
+if (q == ""){
+urlList = [
+"https://substack.com/",
+];
+}
+random = urlList[fuMRandom(0, urlList.length - 1)];
+url = random;
+sRedirectUrl = url;
+break;
+
+
+case "medium#":
+case "med#":
+q = q3.replace(qCom, '');
+q = q.trim();
+q = encodeURIComponent(q);
+urlList = [
+"https://medium.com/search?q=" + q,
+];
+if (q == ""){
+urlList = [
+"https://medium.com/",
+];
+}
+random = urlList[fuMRandom(0, urlList.length - 1)];
+url = random;
+sRedirectUrl = url;
+break;
+
+
 case "neo#":
 q = q3.replace(qCom, '');
 q = q.trim();
@@ -371,44 +409,6 @@ urlList = [
 if (q == ""){
 urlList = [
 "https://mu.social/",
-];
-}
-random = urlList[fuMRandom(0, urlList.length - 1)];
-url = random;
-sRedirectUrl = url;
-break;
-
-
-case "substack#":
-case "sub#":
-q = q3.replace(qCom, '');
-q = q.trim();
-q = encodeURIComponent(q);
-urlList = [
-"https://substack.com/search/"+ q +"?searching=note",
-];
-if (q == ""){
-urlList = [
-"https://substack.com/",
-];
-}
-random = urlList[fuMRandom(0, urlList.length - 1)];
-url = random;
-sRedirectUrl = url;
-break;
-
-
-case "medium#":
-case "med#":
-q = q3.replace(qCom, '');
-q = q.trim();
-q = encodeURIComponent(q);
-urlList = [
-"https://medium.com/search?q=" + q,
-];
-if (q == ""){
-urlList = [
-"https://medium.com/",
 ];
 }
 random = urlList[fuMRandom(0, urlList.length - 1)];
@@ -1591,12 +1591,14 @@ q = q.trim();
 q = encodeURIComponent(q);
 urlList = [
 "https://www.google.com/search?q=" + q + " site:blogspot.com OR site:dreamwidth.org",
-"https://www.bing.com/search?q=" + q + " site:blogspot.com OR site:dreamwidth.org",
+"https://www.bing.com/search?q=" + q + " site:blogspot.com OR site:dreamwidth.org&form=somesite",
+"https://medium.com/search?q=" + q,
 ];
 if (q == ""){
 urlList = [
 "https://blogspot.com/",
 "https://dreamwidth.org/",
+"https://medium.com/",
 ];
 }
 random = urlList[fuMRandom(0, urlList.length - 1)];

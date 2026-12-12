@@ -3,6 +3,16 @@ var linksJsonVar =
 
 [
     {
+        "id": "375",
+        "text": "Medium",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/medium.com\/",
+        "tag": "#blog #platform",
+        "time": 1797079687,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/links\/?id=375\"  title=\"id=375 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "374",
         "text": "OddsRabbit - Communities for everything you love.",
         "text2": "",
