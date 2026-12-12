@@ -680,6 +680,7 @@ urlList = [
 "https://wordpress.com/discover/search?q=" + q,
 "https://www.threads.net/search/?q=" + q,
 "https://x.com/search?q=" + q,
+"https://substack.com/search/" + q,
 ];
 if (q == ""){
 urlList = [
@@ -691,6 +692,7 @@ urlList = [
 "https://wordpress.com/discover/",
 "https://www.threads.net/",
 "https://x.com/",
+"https://substack.com/",
 ];
 }
 random = urlList[fuMRandom(0, urlList.length - 1)];

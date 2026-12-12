@@ -3,6 +3,26 @@ var linksJsonVar =
 
 [
     {
+        "id": "377",
+        "text": "Stack Overflow - Where Developers Learn, Share, & Build Careers",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/stackoverflow.com\/",
+        "tag": "#platform #forums",
+        "time": 1797091106,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/links\/?id=377\"  title=\"id=377 (permanent link)\" >id<\/a>"
+    },
+    {
+        "id": "376",
+        "text": "Substack",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/substack.com\/",
+        "tag": "#platform #SocialNetwork #SocialMedia #blog",
+        "time": 1797090671,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/links\/?id=376\"  title=\"id=376 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "375",
         "text": "Medium",
         "text2": "",
@@ -2778,7 +2798,7 @@ var linksJsonVar =
         "text2": "",
         "text3": "",
         "url": "https:\/\/www.reddit.com\/",
-        "tag": "#SocialMedia #SocialNetwork #platform",
+        "tag": "#SocialMedia #SocialNetwork #platform #forums",
         "time": 1705749299,
         "rightFooter": "<a class=\"brand\" href=\"\/pages\/links\/?id=11\"  title=\"id=11 (permanent link)\" >id<\/a>"
     },
