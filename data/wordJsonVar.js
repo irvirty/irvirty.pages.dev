@@ -5509,8 +5509,8 @@ var wordJsonVar =
     },
     {
         "text": "\u043f\u0435\u0440\u043e",
-        "text2": "pen",
-        "text3": "bol\u00edgrafo"
+        "text2": "feather",
+        "text3": "pluma"
     },
     {
         "text": "\u043f\u0435\u0440\u0441\u0438\u043a",
