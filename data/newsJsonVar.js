@@ -3,6 +3,16 @@ var newsJsonVar =
 
 [
     {
+        "id": "109",
+        "text": "AI safety can't wait\u2014We need bold action now to protect the public - The Official Microsoft Blog",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/blogs.microsoft.com\/blog\/2026\/12\/08\/ai-safety-cant-wait\/",
+        "tag": "#technology #AI #Microsoft",
+        "time": 1797342591,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/news\/?id=109\"  title=\"id=109 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "108",
         "text": "Meet Skydive | OpenAI",
         "text2": "",

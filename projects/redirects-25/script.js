@@ -1,4 +1,4 @@
-// Search redirect v.2.15.24
+// Search redirect v.2.15.25
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -828,6 +828,7 @@ sRedirectUrl = url;
 break;
 
 
+case "news#":
 case "n#":
 q = q3.replace(qCom, '');
 q = q.trim();
@@ -852,24 +853,6 @@ sRedirectUrl = url;
 break;
 
 
-case "mem#":
-q = q3.replace(qCom, '');
-q = q.trim();
-q = encodeURIComponent(q);
-urlList = [
-"https://www.techmeme.com/search/query?q=" + q,
-];
-if (q == ""){
-urlList = [
-"https://www.techmeme.com/",
-];
-}
-random = urlList[fuMRandom(0, urlList.length - 1)];
-url = random;
-sRedirectUrl = url;
-break;
-
-
 case "nn#":
 case "n2#":
 q = q3.replace(qCom, '');
@@ -884,6 +867,24 @@ urlList = [
 "https://www.reddit.com/r/worldnews/",
 "https://flipboard.com/topic/world",
 "https://en.wikinews.org/",
+];
+}
+random = urlList[fuMRandom(0, urlList.length - 1)];
+url = random;
+sRedirectUrl = url;
+break;
+
+
+case "mem#":
+q = q3.replace(qCom, '');
+q = q.trim();
+q = encodeURIComponent(q);
+urlList = [
+"https://www.techmeme.com/search/query?q=" + q,
+];
+if (q == ""){
+urlList = [
+"https://www.techmeme.com/",
 ];
 }
 random = urlList[fuMRandom(0, urlList.length - 1)];
