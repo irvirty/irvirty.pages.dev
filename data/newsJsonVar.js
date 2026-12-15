@@ -3,6 +3,16 @@ var newsJsonVar =
 
 [
     {
+        "id": "108",
+        "text": "Meet Skydive | OpenAI",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/openai.com\/index\/meet-skydive\/",
+        "tag": "#technology #AI #OpenAI #Skydive",
+        "time": 1797326815,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/news\/?id=108\"  title=\"id=108 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "107",
         "text": "Introducing GPT\u20116.3 Astra | OpenAI",
         "text2": "",

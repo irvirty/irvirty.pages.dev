@@ -21,6 +21,7 @@ var confSpeedDialDataArr = localStorage.getItem("confSpeedDialData");
 var confSpeedDialDataArr = [];
 
 confSpeedDialDataArr.push({"text":"Wikipedia", "url":"https://www.wikipedia.org/"});
+confSpeedDialDataArr.push({"text":"Raddit", "url":"https://www.reddit.com/"});
 confSpeedDialDataArr.push({"text":"Flipboard", "url":"https://flipboard.com/"});
 confSpeedDialDataArr.push({"text":"Firefox", "url":"https://www.firefox.com/"});
 
