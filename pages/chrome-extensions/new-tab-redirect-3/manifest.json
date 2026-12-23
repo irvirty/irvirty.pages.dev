@@ -2,7 +2,7 @@
 
   "manifest_version": 3,
   "name": "New tab redirect",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "Your own URL website will open in a New Tab",
 
 "icons": {

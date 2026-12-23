@@ -1,4 +1,4 @@
-// Search redirect v.2.15.25
+// Search redirect v.2.15.26
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -615,7 +615,7 @@ q = q3.replace(qCom, '');
 q = q.trim();
 q = encodeURIComponent(q);
 urlList = [
-"https://www.reddit.com/search/?q=" + q + "&type=posts&sort=new",
+"https://www.reddit.com/search/?q=" + q,
 ];
 if (q == ""){
 urlList = [
@@ -675,7 +675,7 @@ urlList = [
 "https://nostter.app/search?q=" + q + "&proxy=on",
 "https://bsky.app/search?q=" + q,
 "https://www.oddsrabbit.com/t/" + q + "/",
-"https://www.reddit.com/search/?q=" + q + "&type=posts&sort=new",
+"https://www.reddit.com/search/?q=" + q,
 "https://www.tumblr.com/search/" + q,
 "https://wordpress.com/discover/search?q=" + q,
 "https://www.threads.net/search/?q=" + q,
