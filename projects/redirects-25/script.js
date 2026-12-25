@@ -1,4 +1,4 @@
-// Search redirect v.2.15.26
+// Search redirect v.2.15.27
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -485,6 +485,25 @@ urlList = [
 if (q == ""){
 urlList = [
 "https://x.com/",
+];
+}
+random = urlList[fuMRandom(0, urlList.length - 1)];
+url = random;
+sRedirectUrl = url;
+break;
+
+
+case "mas#":
+case "mastodon#":
+q = q3.replace(qCom, '');
+q = q.trim();
+q = encodeURIComponent(q);
+urlList = [
+"https://mastodon.social/search?q=" + q + "&type=statuses",
+];
+if (q == ""){
+urlList = [
+"https://mastodon.social/",
 ];
 }
 random = urlList[fuMRandom(0, urlList.length - 1)];

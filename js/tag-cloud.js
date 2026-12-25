@@ -340,7 +340,7 @@ tagListCloud("");
 function modeSwitch(mode, tagList, tagListSortConf){
 
 let tagModePrint = "";
-let tagsModeList = `Search SearchOther News Hashtag GooglePS`;
+let tagsModeList = `Search SearchOther News Social Hashtag GooglePS`;
 
 let arr = fuMSplit(tagsModeList);
 let tagListPrint = `<span class="op">mode:</span>`;
