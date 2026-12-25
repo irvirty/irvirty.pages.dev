@@ -3,6 +3,16 @@ var newsJsonVar =
 
 [
     {
+        "id": "114",
+        "text": "Gemini Helium: fast AI for high-volume workloads",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/blog.google\/innovation-and-ai\/models-and-research\/gemini-models\/introducing-gemini-helium\/",
+        "tag": "#AI #Google",
+        "time": 1798200328,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/news\/?id=114\"  title=\"id=114 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "113",
         "text": "headingoffset HTML global attribute - HTML | MDN",
         "text2": "",
