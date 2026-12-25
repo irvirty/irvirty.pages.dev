@@ -3,6 +3,16 @@ var newsJsonVar =
 
 [
     {
+        "id": "113",
+        "text": "headingoffset HTML global attribute - HTML | MDN",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/HTML\/Reference\/Global_attributes\/headingoffset",
+        "tag": "#programming #coding #HTML #WebDesign #WebDev #WebDevelopment #tags",
+        "time": 1798199874,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/news\/?id=113\"  title=\"id=113 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "112",
         "text": "Introducing Gemini Titanium for frontier cyber defense",
         "text2": "",
