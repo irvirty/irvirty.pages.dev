@@ -3,6 +3,16 @@ var notesJsonVar =
 
 [
     {
+        "id": "129",
+        "text": "headingoffset HTML global attribute - HTML | MDN",
+        "text2": "===\r\n<article headingoffset=\"1\">\r\n  <section headingoffset=\"2\">\r\n    <h2>Level 5<\/h2>\r\n  <\/section>\r\n<\/article>",
+        "text3": "",
+        "url": "https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/HTML\/Reference\/Global_attributes\/headingoffset",
+        "tag": "#HTML #code",
+        "time": 1798199543,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/notes\/?id=129\"  title=\"id=129 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "128",
         "text": "Fixed: Middle-Click Paste Not Working in GNOME Terminal on Ubuntu | by gengwg | Medium",
         "text2": "",

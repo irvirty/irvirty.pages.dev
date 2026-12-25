@@ -303,6 +303,7 @@ to { transform: rotate(-360deg); font-size: 18px; }
 input[type="number"]:invalid { color: var(--red); }
 input[type="number"]:valid { color: var(--green); }
 
+/*delme
 h1 {
 z-index: 1;
 font-size: 5em;
@@ -322,7 +323,7 @@ top: 50%;
  border-bottom: 1em solid var(--bg);
 
   width: 100%;
-}
+}*/
 
 /*
 html::before {
