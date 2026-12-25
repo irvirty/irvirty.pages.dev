@@ -8,7 +8,7 @@ var newsJsonVar =
         "text2": "",
         "text3": "",
         "url": "https:\/\/blog.google\/innovation-and-ai\/models-and-research\/gemini-models\/introducing-gemini-helium\/",
-        "tag": "#AI #Google",
+        "tag": "#Gemini #AI #Google",
         "time": 1798200328,
         "rightFooter": "<a class=\"brand\" href=\"\/pages\/news\/?id=114\"  title=\"id=114 (permanent link)\" >id<\/a>"
     },
