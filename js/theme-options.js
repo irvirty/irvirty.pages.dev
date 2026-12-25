@@ -169,7 +169,7 @@ let rusultBgUrl = `
 
 <div class="wrapper">
 
-<h2 class="op tCenter">Custom background image (experimental)</h2>
+<h2 class="op tCenter">Custom background image:</h2>
 
 <form>
 <label class="small" for="idBgImg">Image URL:</label>
