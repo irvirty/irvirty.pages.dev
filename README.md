@@ -1,7 +1,7 @@
 # irvirty.pages.dev
 
 <!--https://stackoverflow.com/questions/61071158/add-image-with-link-in-githubs-readme-md#-->
-[![banner](/img/github-banner-settings.png)](/img/screenshot.png) 
+[![banner](/img/github-banner-settings.png)](/img/github-banner-settings.png) 
    
 ---
   
