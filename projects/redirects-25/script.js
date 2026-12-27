@@ -1861,6 +1861,24 @@ sRedirectUrl = url;
 break;
 
 
+case "web#":
+q = q3.replace(qCom, '');
+q = q.trim();
+q = encodeURIComponent(q);
+urlList = [
+"https://www.google.com/search?q=" + q + "&udm=web",
+];
+if (q == ""){
+urlList = [
+"https://www.google.com/",
+];
+}
+random = urlList[fuMRandom(0, urlList.length - 1)];
+url = random;
+sRedirectUrl = url;
+break;
+
+
 case "gh#":
 q = q3.replace(qCom, '');
 q = q.trim();
