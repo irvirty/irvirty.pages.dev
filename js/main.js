@@ -638,8 +638,8 @@ var themeListLight = [
 "l-olive",
 "l-orange",
 "l-pink",
-"l-purple",
 "l-plum",
+"l-purple",
 "l-red",
 "l-sea",
 "l-seashell",
@@ -660,6 +660,7 @@ var themeListOther = [
 "o-red",
 "o-sea",
 "o-silver",
+"o-seashell",
 "o-violet",
 "o-yellow"
 ];

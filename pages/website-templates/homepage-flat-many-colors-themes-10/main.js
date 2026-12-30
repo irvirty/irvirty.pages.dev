@@ -146,6 +146,7 @@ var themeListOther = [
 "o-red",
 "o-sea",
 "o-silver",
+"o-seashell",
 "o-violet",
 "o-yellow"
 ];
