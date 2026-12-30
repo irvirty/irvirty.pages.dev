@@ -3,6 +3,16 @@ var newsJsonVar =
 
 [
     {
+        "id": "117",
+        "text": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled - ABC News",
+        "text2": "",
+        "text3": "",
+        "url": "https:\/\/abcnews.com\/Politics\/godfather-ai-warns-world-risks-bleak-future-ai\/story?id=139072111",
+        "tag": "#technology #AI",
+        "time": 1798641033,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/news\/?id=117\"  title=\"id=117 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "113",
         "text": "headingoffset HTML global attribute - HTML | MDN",
         "text2": "",
