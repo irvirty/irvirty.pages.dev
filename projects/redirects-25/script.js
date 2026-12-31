@@ -1,4 +1,4 @@
-// Search redirect v.2.15.27
+// Search redirect v.2.15.28
 // Search query + command
 // Example: "text goo" or "text google", "text bin" or "text bing"
 
@@ -1546,7 +1546,7 @@ url = random;
 sRedirectUrl = url;
 break;
 
-
+case "live#":
 case "liv#":
 q = q3.replace(qCom, '');
 q = q.trim();

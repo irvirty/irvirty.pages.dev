@@ -1,5 +1,15 @@
 [
     {
+        "id": "130",
+        "text": "random() CSS function - CSS | MDN",
+        "text2": "===\r\nbackground: hsl(random(0, 360) 50% 50%);",
+        "text3": "",
+        "url": "https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/CSS\/Reference\/Values\/random",
+        "tag": "#CSS #code",
+        "time": 1798722796,
+        "rightFooter": "<a class=\"brand\" href=\"\/pages\/notes\/?id=130\"  title=\"id=130 (permanent link)\" >id<\/a>"
+    },
+    {
         "id": "129",
         "text": "headingoffset HTML global attribute - HTML | MDN",
         "text2": "===\r\n<article headingoffset=\"1\">\r\n  <section headingoffset=\"2\">\r\n    <h2>Level 5<\/h2>\r\n  <\/section>\r\n<\/article>",

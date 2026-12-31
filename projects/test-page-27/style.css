@@ -1,8 +1,7 @@
 /* v.1.1.5 */
 
-
 .testRandom {
-color: random(red, green, blue);
+background: hsl(random(0, 360) 50% 50%);
 }
 
 /**/
