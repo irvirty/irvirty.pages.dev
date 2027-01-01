@@ -1,4 +1,4 @@
-// Main js v.7.4.2
+// Main js v.7.4.3
 // For second navigation, footer, themes, etc
 
 if (confD == undefined) { var confD = "/"; }
@@ -532,7 +532,7 @@ document.getElementById("footer").innerHTML = `
 
 <br>
 
-<span class="op inlineBlock padding" style="padding-right: 0; padding-left: 0;" title="update"><!--2019-->© 2026 ${conf["confUsernameUpper"]}, License:</span> 
+<span class="op inlineBlock padding" style="padding-right: 0; padding-left: 0;" title="update"><!--2019-->© 2027 ${conf["confUsernameUpper"]}, License:</span> 
 <a class="brand inlineBlock padding" style="padding-left: 0;" rel="license" title="Licenses for content" href="${confD}pages/about/#license">CC BY-SA 4.0 <sup>*</sup></a>
 <span class="op gray">|</span>
 
