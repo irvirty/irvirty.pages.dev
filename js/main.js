@@ -532,7 +532,7 @@ document.getElementById("footer").innerHTML = `
 
 <br>
 
-<span class="op inlineBlock padding" style="padding-right: 0; padding-left: 0;" title="update"><!--2019-->© 2027 ${conf["confUsernameUpper"]}, License:</span> 
+<span class="op inlineBlock padding" style="padding-right: 0; padding-left: 0;"><!--2019-->© <span id="footerYear">2027</span> ${conf["confUsernameUpper"]}, License:</span> 
 <a class="brand inlineBlock padding" style="padding-left: 0;" rel="license" title="Licenses for content" href="${confD}pages/about/#license">CC BY-SA 4.0 <sup>*</sup></a>
 <span class="op gray">|</span>
 
@@ -545,6 +545,8 @@ document.getElementById("footer").innerHTML = `
 
 `;
 }
+
+document.getElementById("footerYear").innerHTML = new Date().getFullYear();
 
 // end footer
 
