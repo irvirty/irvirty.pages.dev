@@ -23,33 +23,6 @@
 > [!IMPORTANT]
 > The Google analytics ID is in the file "/js/main.js", it works if accept the cookie (you can replace with your ID).  
   
----  
-  
-## ⭐ Tag cloud:  
-  
-[website](https://github.com/topics/website/),
-[static-site](https://github.com/topics/static-site/),
-[cloudflare-pages](https://github.com/topics/cloudflare-pages/),
-[personal-website](https://github.com/topics/personal-website/),
-[portfolio](https://github.com/topics/portfolio/),
-[projects](https://github.com/topics/projects/),
-[creative-commons](https://github.com/topics/creative-commons/),
-[open-source](https://github.com/topics/open-source/),
-[extensions](https://github.com/topics/extensions/),
-[games](https://github.com/topics/games/),
-[homepage](https://github.com/topics/homepage/),
-[html](https://github.com/topics/html/),
-[css](https://github.com/topics/css/),
-[javascript](https://github.com/topics/javascript/),
-[themes](https://github.com/topics/themes/),
-[web-design](https://github.com/topics/web-design/),
-[web-development](https://github.com/topics/web-development/),
-[webdesign](https://github.com/topics/webdesign/),
-[webdev](https://github.com/topics/webdev/),
-[example](https://github.com/topics/example/),
-[example](https://github.com/topics/example/),
-[example](https://github.com/topics/example/),
-  
 ---
   
 ## 🧾 License:  
