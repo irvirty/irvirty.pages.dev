@@ -1,4 +1,4 @@
-// Main js v.7.4.3
+// Main js v.7.4.4
 // For second navigation, footer, themes, etc
 
 if (confD == undefined) { var confD = "/"; }
@@ -87,7 +87,7 @@ var confData = [
 "confTitle":"Icons",
 "confDescription":"Enable Disable Icons.",
 "confName":"confIconStatus",
-"confValueDefault":"off",
+"confValueDefault":"on",
 "confValueVariant":["on", "off", "random"],
 },
 {
